@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manshi - Resume</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to right, #e0eafc, #cfdef3);
+        color: #2c3e50;
+        line-height: 1.6;
+    }
+
+    .container {
+        max-width: 850px;
+        margin: 30px auto;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        padding: 25px;
+        border-radius: 10px;
+    }
+
+    header {
+        text-align: center;
+        background: linear-gradient(to right, #2c3e50, #4ca1af);
+        color: white;
+        padding: 30px;
+        border-radius: 10px;
+        margin-bottom: 25px;
+        transition: all 0.3s ease;
+    }
+
+    header:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.8em;
+        letter-spacing: 1px;
+    }
+
+    header p {
+        margin: 6px 0;
+        font-size: 14px;
+    }
+
+    section {
+        margin-bottom: 25px;
+        padding: 15px;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    section:hover {
+        background-color: #f8f9fa;
+        transform: scale(1.01);
+    }
+
+    section h2 {
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 5px;
+        color: #3498db;
+    }
+
+    .education, .skills, .extracurriculars, .courses {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .education-item, .activity-item, .course-item {
+        flex: 1 1 100%;
+        margin-bottom: 10px;
+    }
+
+    .skills {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .skill-category {
+        flex: 1;
+        background-color: #f8f9fa;
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    .skill-category h3 {
+        color: #3498db;
+        margin-bottom: 10px;
+    }
+
+    .skills ul {
+        list-style-type: none;
+        padding-left: 0;
+    }
+
+    .skills li {
+        margin: 8px 0;
+        padding: 6px;
+        background-color: white;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .extracurriculars ul, .courses ul {
+        padding-left: 20px;
+    }
+
+    .extracurriculars li {
+        margin-bottom: 12px;
+    }
+
+    @media (max-width: 600px) {
+        header h1 {
+            font-size: 2em;
+        }
+        .container {
+            padding: 15px;
+        }
+        .skills {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Manshi </h1>
+            <p>B.Tech Computer Science — 2nd Year</p>
+            <p>📧 kumarimansipatwa2446@gmail.com | 📱 +91 9508486930 | 📍 Lucknow, Uttar Pradesh | 🔗 <a href="https://www.linkedin.com/in/manshi" style="color: white;">LinkedIn</a></p>
+        </header>
+
+        <section id="objective">
+            <h2>Objective</h2>
+            <p>"To secure a challenging position where I can utilize my skills, learn from experienced professionals, and contribute effectively to organizational goals."</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <strong>Babu Banarasi Das University, Lucknow</strong> (2024 – 2028)<br>
+                B.Tech in Computer Science & Engineering<br>
+                CGPA: 9.6 / 10
+            </div>
+            <div class="education-item">
+                <strong>Shri Bapu Intermediate College, Deoria, Uttar Pradesh</strong> (2023 - 2024)<br>
+                Class XII — UP Board | 81.6%
+            </div>
+            <div class="education-item">
+                <strong>DAV Public School, Siwan, Bihar</strong> (2021 – 2022)<br>
+                Class X — CBSE | 93.6%
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill-category">
+                    <h3>Technical:</h3>
+                    <ul>
+                        <li>Basic Computer Knowledge</li>
+                        <li>MS Word / MS Excel</li>
+                        <li>HTML & CSS</li>
+                        <li>Java (basics)</li>
+                        <li>MySQL (basics)</li>
+                        <li>Git & GitHub (basic knowledge)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Soft Skills:</h3>
+                    <ul>
+                        <li>Communication</li>
+                        <li>Time Management</li>
+                        <li>Willingness to Learn</li>
+                        <li>Team Collaboration</li>
+                        <li>Adaptability</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="extracurriculars">
+            <h2>Extracurriculars & Clubs</h2>
+            <ul>
+                <li><strong>Art Competition (NSS Event)</strong><br>• Secured 2nd position in an art competition.<br>• Showcased creativity and visual expression skills.</li>
+                <li><strong>Tech Expo</strong><br>• Participated in a technical exhibition.<br>• Demonstrated interest in technology and innovation.</li>
+                <li><strong>Utkarsh (Science Expo)</strong><br>• Contributed to poster making under Science Expo.<br>• Presented creative ideas through visual design.</li>
+                <li><strong>AI Debate Competition</strong><br>• Participated in a debate on AI-related topics.<br>• Developed communication and critical thinking skills.</li>
+                <li><strong>College Activities</strong><br>• Actively participated in various college events.<br>• Demonstrated teamwork and involvement in group activities.</li>
+            </ul>
+        </section>
+
+        <section id="courses">
+            <h2>Courses & Learning</h2>
+            <ul>
+                <li>Completed basic learning in Java programming</li>
+                <li>Learned fundamentals of HTML & CSS for web development</li>
+                <li>Developed basic understanding of programming concepts</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
